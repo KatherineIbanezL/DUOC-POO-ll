@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/patterns/command/AgregarProdCommand.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/patterns/decorator/Descuento10.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/model/DiscountManager.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/Main.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/view/CarritoView.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/model/Producto.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/view/DescuentoView.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/controller/DescuentoController.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/controller/ProductoController.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/model/Pedido.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/controller/CarritoController.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/patterns/command/EliminarProdCommand.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/patterns/decorator/DescuentoCategoria.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/patterns/decorator/Component.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/view/ProductoView.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/patterns/decorator/BasePrecio.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/model/Usuario.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/model/ProductoRepository.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/patterns/decorator/DescuentoDecorator.java</file>
+            <file>file:/C:/Users/Katherine/Desktop/Duoc-POO/sumativa1/src/patterns/command/Command.java</file>
+        </group>
+    </open-files>
+</project-private>
